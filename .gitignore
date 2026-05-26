@@ -3,5 +3,4 @@ backend/__pycache__/
 frontend/node_modules/
 dataset/onlinefraud.csv
 __pycache__/
-*.pkl
 .env
